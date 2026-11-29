@@ -52,7 +52,9 @@ const Visual: React.FC<{ abs: number }> = ({ abs }) => {
   const ready = useFontsReady();
   const t = abs / TL.fps;
   if (abs < B1_END) return <Cinema from={abs - cur} fadeEnd={false} mute />;
-  const b = BLOCOS.find((x) => t >= x.a - 1e-6 && t < x.b) || BLOCOS[BLOCOS.length - 1];
+  // limites dos blocos arredondados para quadros (o início do B02, 19,367 s, cai no quadro 581)
+  const fr = (s: number) => Math.round(s * TL.fps);
+  const b = BLOCOS.find((x) => abs >= fr(x.a) && abs < fr(x.b)) || (abs < fr(BLOCOS[0].b) ? BLOCOS[0] : BLOCOS[BLOCOS.length - 1]);
   const Comp = b.C;
   return (
     <AbsoluteFill style={{ background: "#000" }}>
