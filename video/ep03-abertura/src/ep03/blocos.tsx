@@ -240,8 +240,10 @@ export const B6: React.FC<BP> = ({ t, frame }) => {
     );
   }
   // probabilidades na superfície do monitor
-  const size = 92, X = 140, Y = 420;
+  const X = 120, Y = 420;
   const base = "O paciente está";
+  // tamanho escolhido para que a frase completa ("… em ventil" + cursor) caiba na tela virtual
+  const size = Math.min(92, Math.floor((92 * 820) / measure(base + " em ventil", 92)));
   const w0 = measure(base, size);
   const step1 = kOut(t, 98.7, 99.2), step2 = kOut(t, 101.9, 102.3);
   const recalc = k(t, 101.08, 101.5);
