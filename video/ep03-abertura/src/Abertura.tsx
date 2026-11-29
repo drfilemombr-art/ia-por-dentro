@@ -350,7 +350,7 @@ export const Captions: React.FC<{ t: number }> = ({ t }) => {
               fontSize: 54,
               lineHeight: 1.2,
               color: "#F5F7F9",
-              textShadow: "0 2px 14px rgba(0,0,0,0.6)",
+              textShadow: "0 0 4px rgba(0,0,0,0.9), 0 2px 16px rgba(0,0,0,0.85), 0 0 34px rgba(0,0,0,0.6)",
               opacity: o,
             }}
           >

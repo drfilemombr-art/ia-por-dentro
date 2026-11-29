@@ -185,10 +185,12 @@ export const B5: React.FC<BP> = ({ t, frame }) => {
     { id: 77913, tx: "· · ·", blur: true }, { id: 77914, tx: "␣consac" }, { id: 77915, tx: "pac", sel: true }, { id: 77916, tx: "␣katoa" }, { id: 77917, tx: "· · ·", blur: true },
   ];
   const SX = 600, SY = py - 140;
-  const [lx, ly] = A("linha"), [mx, my] = A("linha_meio"), [bx, by] = A("linhas_baixo");
+  const [lx, ly] = A("linha"), [mx, my] = A("linha_meio");
   return (
     <AbsoluteFill style={{ background: "#000" }}>
       <ShotFrames plano="b5" frame={frame} />
+      {/* no plano aberto da tabela, a borda do token " em" entra pelo alto do quadro: máscara */}
+      <div style={{ position: "absolute", left: 0, top: 0, width: 1080, height: 560, opacity: k(t, 85.3, 85.8), background: "linear-gradient(#000 0%, #000 72%, rgba(0,0,0,0) 100%)" }} />
       {/* folha de consulta: um índice tipográfico; só uma linha nítida */}
       <div style={{ position: "absolute", left: SX, top: SY, width: 400, opacity: sheet }}>
         <div style={{ fontFamily: FONT.caption, fontSize: 26, color: "#8E99A4", marginBottom: 14, letterSpacing: "0.02em" }}>vocabulário · o200k_base</div>
@@ -207,7 +209,7 @@ export const B5: React.FC<BP> = ({ t, frame }) => {
       <Tag x={lx} y={ly - 92} align="left" size={28} w={700} opacity={win(t, 81.7, 85.2, 0.3)}>linha 77915 da tabela de vetores</Tag>
       <Tag x={mx} y={my - 150} align="left" size={64} w={500} opacity={win(t, 82.4, 85.2, 0.3)}><span style={{ color: C.cyan, fontWeight: 600 }}>vetor</span></Tag>
       <Tag x={mx} y={my - 74} align="left" size={28} w={700} opacity={win(t, 82.6, 85.2, 0.3)}>milhares de valores · aqui, ilustrativos …</Tag>
-      <Tag x={540} y={Math.min(1120, by + 70)} size={32} opacity={kOut(t, 85.9, 86.5)}>vetores com <Cy>padrões parecidos</Cy></Tag>
+      <Tag x={540} y={660} size={32} opacity={kOut(t, 85.9, 86.5)}>vetores com <Cy>padrões parecidos</Cy></Tag>
     </AbsoluteFill>
   );
 };
@@ -358,12 +360,12 @@ export const B8: React.FC<BP> = ({ t }) => {
         {/* faixas */}
         <ScreenText x={X} y={640} size={32} color="#8E99A4">entrada</ScreenText>
         <div style={{ position: "absolute", left: X + 170, top: 644, width: inN * SCALE, height: 36, borderRadius: 8, background: "rgba(220,235,245,0.30)" }} />
-        <ScreenText x={X + 180 + Q1_TOK * SCALE + 10} y={640} size={32} mono color="#DDE3E8" opacity={k(t, 125.4, 125.6)}>{inN}</ScreenText>
+        <ScreenText x={X + 180 + Q1_TOK * SCALE + 10} y={640} size={32} mono color="#DDE3E8" opacity={k(t, 126.95, 127.15)}>{Q1_TOK}</ScreenText>
         <ScreenText x={X} y={740} size={32} color="#8E99A4">saída</ScreenText>
         <div style={{ position: "absolute", left: X + 170, top: 744, width: outN * SCALE, height: 36, borderRadius: 8, background: `rgba(${C.cyanRGB},0.55)` }} />
         <div style={{ position: "absolute", left: X + 170 + outN * SCALE + 4, top: 744, width: 260 * think, height: 36, borderRadius: 8, border: `2px dashed rgba(${C.cyanRGB},0.8)`,
           background: `repeating-linear-gradient(135deg, rgba(${C.cyanRGB},0.18) 0 8px, transparent 8px 16px)` }} />
-        <ScreenText x={X + 170} y={800} size={28} color="#BFE9F2" opacity={k(t, 128.2, 128.6)}>visível · {outN} tokens</ScreenText>
+        <ScreenText x={X + 170} y={800} size={28} color="#BFE9F2" opacity={k(t, 129.4, 129.7)}>visível · {R1_TOK} tokens</ScreenText>
         <ScreenText x={X + 170 + R1_TOK * SCALE + 10} y={836} size={28} color="#BFE9F2" opacity={think}>raciocínio interno</ScreenText>
         <ScreenText x={X + 170 + R1_TOK * SCALE + 10} y={870} size={24} color="#8E99A4" opacity={think}>não exibido</ScreenText>
         <ScreenText x={540} y={950} size={28} align="center" color="#8E99A4" opacity={k(t, 125.5, 126.0)}>contagens: o200k_base · {ILUSTRA} da parte interna</ScreenText>

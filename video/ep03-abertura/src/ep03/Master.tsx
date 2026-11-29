@@ -56,7 +56,11 @@ const Visual: React.FC<{ abs: number }> = ({ abs }) => {
   const Comp = b.C;
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      {ready ? (<><Comp t={t} frame={abs} /><Captions t={t} /></>) : null}
+      {ready ? (<><Comp t={t} frame={abs} />
+        {/* véu escuro sob a legenda: separa o texto dos objetos claros do plano */}
+        <div style={{ position: "absolute", left: 0, top: 1160, width: 1080, height: 380, opacity: (["B05", "B06", "B10"].includes(b.id) ? 1 : 0.4) * Math.max(0, ...TL.captions.map((c) => Math.min(interpolate(t, [c.in - 0.2, c.in], [0, 1], clamp), interpolate(t, [c.out, c.out + 0.25], [1, 0], clamp)))),
+          background: "radial-gradient(ellipse 52% 50% at 50% 55%, rgba(0,0,0,0.72) 0%, rgba(0,0,0,0.45) 55%, rgba(0,0,0,0) 100%)" }} />
+        <Captions t={t} /></>) : null}
     </AbsoluteFill>
   );
 };
