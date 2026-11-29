@@ -229,13 +229,13 @@ export const B6: React.FC<BP> = ({ t, frame }) => {
     return (
       <AbsoluteFill style={{ background: "#000" }}>
         <ShotFrames plano="b6" frame={frame} />
-        {TOKS.map((s, i) => { const [x, y] = A(`tok${i}`); return (
-          <div key={i} style={{ position: "absolute", left: x - 80, top: y + 6, width: 160, textAlign: "center", fontFamily: FONT.screen, fontWeight: 500, fontSize: 26, color: i === 6 ? C.cyan : "#D5DCE2", opacity: 0.9 * kOut(t, 89.2, 89.8), textShadow: "0 1px 8px #000" }}><Sp s={s} /></div>
+        {/* rótulos ficam dentro do quadro e fora da faixa da legenda */}
+        {TOKS.map((s, i) => { const [x, y] = A(`tok${i}`); const cx = Math.min(1000, Math.max(80, x)); const vis = x > 30 && x < 1110 && y + 40 < 1180 ? 1 : 0; return (
+          <div key={i} style={{ position: "absolute", left: cx - 80, top: y + 6, width: 160, textAlign: "center", fontFamily: FONT.screen, fontWeight: 500, fontSize: 28, color: i === 6 ? C.cyan : "#D5DCE2", opacity: vis * 0.9 * kOut(t, 89.2, 89.8), textShadow: "0 1px 8px #000" }}><Sp s={s} /></div>
         ); })}
-        {(() => { const [x, y] = A("atual"); return <Tag x={x} y={y - 70} size={26} w={300} opacity={lab}>posição atual</Tag>; })()}
-        {(() => { const [x, y] = A("futuro"); return <Tag x={x} y={y + 44} size={24} w={260} opacity={lab}>próxima · vazia</Tag>; })()}
-        {[0, 1, 2].map((kk) => { const [x, y] = A(`camada${kk}`); return <Tag key={kk} x={x} y={y - 18} align="right" size={24} w={240} opacity={kOut(t, 93.2 + kk * 0.35, 93.6 + kk * 0.35)}>camada {kk + 1}</Tag>; })}
-        <Tag x={540} y={230} size={26} opacity={kOut(t, 89.5, 90.2)}>{ILUSTRA}  ·  camadas simplificadas · a luz vem das posições anteriores</Tag>
+        {(() => { const [, y] = A("atual"); return <Tag x={1040} y={y - 74} align="right" size={28} w={320} opacity={lab}>posição atual ↓</Tag>; })()}
+        {[0, 1, 2].map((kk) => { const [, y] = A(`camada${kk}`); return <Tag key={kk} x={48} y={y - 30} align="left" size={26} w={240} opacity={kOut(t, 93.2 + kk * 0.35, 93.6 + kk * 0.35) * (y < 1180 ? 1 : 0)}>camada {kk + 1}</Tag>; })}
+        <Tag x={540} y={230} size={26} opacity={kOut(t, 89.5, 90.2)}>{ILUSTRA}  ·  camadas simplificadas</Tag>
       </AbsoluteFill>
     );
   }
