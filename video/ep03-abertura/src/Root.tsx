@@ -2,6 +2,7 @@ import React from "react";
 import { Composition } from "remotion";
 import { Abertura } from "./Abertura";
 import { Cinema } from "./Cinema";
+import { Capa } from "./Capa";
 import { Trecho } from "./ep03/Master";
 import { BLOCOS } from "./ep03/blocos";
 import timeline from "../data/timeline.json";
@@ -9,6 +10,7 @@ import timeline from "../data/timeline.json";
 export const Root: React.FC = () => (
   <>
   {/* EP03 completo e, por bloco, a prévia (2 s do bloco anterior na cabeça) e o trecho limpo */}
+  <Composition id="Capa" component={Capa} width={1080} height={1920} fps={timeline.fps} durationInFrames={1} />
   <Composition id="EP03" component={Trecho} width={1080} height={1920} fps={timeline.fps}
     durationInFrames={Math.round(timeline.totalSec * timeline.fps)} defaultProps={{ from: 0, seam: null }} />
   {BLOCOS.map((b) => {

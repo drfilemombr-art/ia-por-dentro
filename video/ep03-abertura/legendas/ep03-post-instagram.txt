@@ -1,0 +1,24 @@
+Afinal, o que é um token? 🧩
+
+ChatGPT, Claude e Gemini não leem palavras nem letras. Eles leem tokens: pedaços de texto que um programa chamado tokenizador corta antes de tudo. É como a gente lê termos médicos: taqui + cardia.
+
+Veja “paciente em ventilação mecânica” no tokenizador do ChatGPT (o200k_base):
+pac | iente | ␣em | ␣ventil | ação | ␣mec | ânica
+São 7 tokens, e cada um vira um número, a sua posição no vocabulário.
+
+Por que isso importa na prática:
+1️⃣ Janela de contexto: o modelo enxerga uma quantidade limitada de tokens por vez. O que passa do limite, ele não vê.
+2️⃣ Custo: o uso é cobrado por token, inclusive os do raciocínio interno, que você não vê.
+3️⃣ Erros estranhos: como enxerga pedaços e não letras, contar as letras de “arara” pode ser difícil para ela.
+
+⚠️ Na clínica: “IC” pode ser insuficiência cardíaca ou intervalo de confiança. O token é o mesmo, e quem decide o sentido é o contexto. Escreva por extenso.
+
+No EP04: como a IA escolhe o próximo token?
+
+💾 Salve para rever e siga @ia.idrfilemom para a série IA por Dentro.
+
+#IAnaMedicina #InteligenciaArtificial #MedicinaDigital #ChatGPT #IAporDentro
+
+---
+Texto alternativo da capa (acessibilidade):
+Título “Afinal, o que é um token?” sobre a frase “paciente em ventilação mecânica” dividida em sete caixas de token, cada uma com seu número de identificação no vocabulário: 77915, 5707, 863, 46936, 3890, 52737 e 104028.
