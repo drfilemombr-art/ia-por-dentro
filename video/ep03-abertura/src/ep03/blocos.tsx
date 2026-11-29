@@ -481,7 +481,7 @@ export const B10: React.FC<BP> = ({ t, frame }) => {
           <ScreenText x={540} y={670} size={84} align="center" weight={600} w={1000} style={{ whiteSpace: "normal" }}>Como a IA escolhe o próximo token?</ScreenText>
         </div>
       </ScreenCanvas>
-      <div style={{ position: "absolute", left: 0, width: 1080, top: 1060, textAlign: "center", opacity: sig }}>
+      <div style={{ position: "absolute", left: 0, width: 1080, top: 1125, textAlign: "center", opacity: sig }}>
         <div style={{ fontFamily: FONT.title, fontWeight: 700, fontSize: 64, color: C.ink, letterSpacing: "-0.02em", textShadow: "0 2px 20px #000" }}>IA por Dentro</div>
         <div style={{ fontFamily: FONT.caption, fontWeight: 600, fontSize: 40, color: C.cyan, marginTop: 6, textShadow: "0 2px 16px #000" }}>@ia.idrfilemom</div>
       </div>
