@@ -9,8 +9,11 @@ const ts = (s) => {
 };
 const blocks = TL.captions.map((c) => ({ in: c.in, out: c.out, text: c.lines.join("\n") }));
 blocks.push({ in: TL.title.parts[0].in, out: TL.title.out, text: TL.title.parts.map((p) => p.text).join("\n") });
+blocks.sort((a, b) => a.in - b.in);
 const srt = blocks.map((b, i) => `${i + 1}\n${ts(b.in)} --> ${ts(b.out)}\n${b.text}\n`).join("\n");
 mkdirSync(new URL("../out/", import.meta.url), { recursive: true });
 writeFileSync(new URL("../out/ep03-abertura.srt", import.meta.url), srt);
 writeFileSync(new URL("../legendas/ep03-abertura.srt", import.meta.url), srt);
+writeFileSync(new URL("../legendas/ep03-completo.srt", import.meta.url), srt);
+writeFileSync(new URL("../out/ep03-completo.srt", import.meta.url), srt);
 process.stdout.write(srt);

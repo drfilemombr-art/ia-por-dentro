@@ -1,0 +1,321 @@
+1
+00:00:00,000 --> 00:00:02,280
+Quando você escreve
+para o ChatGPT,
+
+2
+00:00:02,280 --> 00:00:04,090
+o Claude ou o Gemini,
+
+3
+00:00:04,090 --> 00:00:06,120
+nenhum deles lê palavras,
+
+4
+00:00:06,120 --> 00:00:07,150
+nem letras.
+
+5
+00:00:07,150 --> 00:00:08,550
+Eles leem tokens.
+
+6
+00:00:08,940 --> 00:00:11,200
+Mas, afinal,
+o que é um token?
+
+7
+00:00:11,380 --> 00:00:14,840
+No episódio 1, vimos que a IA
+faz contas com números,
+
+8
+00:00:14,840 --> 00:00:16,860
+mas você escreve palavras.
+
+9
+00:00:16,860 --> 00:00:19,390
+Quem faz essa tradução
+é o token.
+
+10
+00:00:19,390 --> 00:00:21,800
+Pense em como a gente
+lê termos médicos.
+
+11
+00:00:21,800 --> 00:00:23,180
+Taquicardia:
+
+12
+00:00:23,180 --> 00:00:24,550
+taqui, rápido;
+
+13
+00:00:24,550 --> 00:00:26,250
+cardia, coração.
+
+14
+00:00:26,250 --> 00:00:29,250
+A gente quebra a palavra
+em pedaços conhecidos.
+
+15
+00:00:29,250 --> 00:00:31,150
+A IA faz algo parecido.
+
+16
+00:00:31,150 --> 00:00:34,200
+Antes de tudo, um programa
+chamado tokenizador
+
+17
+00:00:34,200 --> 00:00:36,950
+corta o texto em pedaços
+que aparecem muito.
+
+18
+00:00:36,950 --> 00:00:39,000
+Esses pedaços são os tokens.
+
+19
+00:00:39,410 --> 00:00:42,960
+Veja a frase:
+
+20
+00:00:42,960 --> 00:00:45,780
+Palavras comuns costumam
+virar um token só.
+
+21
+00:00:45,780 --> 00:00:49,350
+Palavras longas ou raras
+viram dois ou três pedaços.
+
+22
+00:00:49,350 --> 00:00:52,780
+A OpenAI e o Google dão
+a mesma regra prática:
+
+23
+00:00:52,780 --> 00:00:54,600
+em inglês, um token tem,
+
+24
+00:00:54,600 --> 00:00:56,550
+em média, uns
+quatro caracteres.
+
+25
+00:00:56,840 --> 00:00:59,100
+Outras línguas costumam
+gastar mais.
+
+26
+00:00:59,100 --> 00:01:02,700
+Um estudo de Oxford mostrou
+que o tokenizador do ChatGPT
+
+27
+00:01:02,700 --> 00:01:05,500
+usava cerca de uma vez
+e meia mais tokens
+
+28
+00:01:05,500 --> 00:01:08,300
+para o mesmo texto em
+italiano do que em inglês.
+
+29
+00:01:08,300 --> 00:01:10,900
+E cada empresa tem
+o seu tokenizador.
+
+30
+00:01:10,900 --> 00:01:13,300
+O mesmo texto pode dar
+contas diferentes
+
+31
+00:01:13,300 --> 00:01:15,700
+no Claude, no ChatGPT
+e no Gemini.
+
+32
+00:01:16,090 --> 00:01:18,500
+Depois, cada token
+vira um número,
+
+33
+00:01:18,500 --> 00:01:20,250
+a sua posição
+num dicionário.
+
+34
+00:01:20,250 --> 00:01:22,100
+E esse número vira
+uma lista
+
+35
+00:01:22,100 --> 00:01:23,700
+com milhares de
+outros números,
+
+36
+00:01:23,700 --> 00:01:25,250
+que carrega o significado.
+
+37
+00:01:25,250 --> 00:01:28,500
+Tokens de sentido parecido
+ficam perto uns dos outros.
+
+38
+00:01:28,860 --> 00:01:32,500
+A partir daí, cada token
+da frase recebe informação
+
+39
+00:01:32,500 --> 00:01:34,950
+dos anteriores,
+camada após camada,
+
+40
+00:01:34,950 --> 00:01:36,400
+até o modelo estimar
+
+41
+00:01:36,400 --> 00:01:38,400
+as probabilidades
+do próximo token.
+
+42
+00:01:38,400 --> 00:01:41,800
+Ele escolhe um, coloca
+no fim do texto e repete,
+
+43
+00:01:41,800 --> 00:01:43,000
+token por token.
+
+44
+00:01:43,320 --> 00:01:44,950
+Isso explica três coisas.
+
+45
+00:01:44,950 --> 00:01:47,100
+A primeira é a
+memória de trabalho,
+
+46
+00:01:47,100 --> 00:01:49,150
+chamada de
+janela de contexto.
+
+47
+00:01:49,150 --> 00:01:51,950
+Quantos tokens o modelo
+enxerga de uma vez?
+
+48
+00:01:51,950 --> 00:01:54,850
+Hoje, Claude, ChatGPT
+e Gemini têm modelos
+
+49
+00:01:54,850 --> 00:01:57,950
+que chegam a cerca de
+um milhão de tokens.
+
+50
+00:01:57,950 --> 00:02:01,050
+Pelas contas do Google,
+isso dá uns oito romances.
+
+51
+00:02:01,050 --> 00:02:03,300
+O que passa do limite,
+o modelo não vê.
+
+52
+00:02:03,590 --> 00:02:05,300
+A segunda é o custo.
+
+53
+00:02:05,300 --> 00:02:07,850
+Preço e energia são
+contados por token,
+
+54
+00:02:07,850 --> 00:02:10,600
+e os modelos que raciocinam
+antes de responder
+
+55
+00:02:10,600 --> 00:02:12,600
+gastam tokens que
+você nem vê.
+
+56
+00:02:12,680 --> 00:02:14,950
+A terceira são alguns
+erros estranhos.
+
+57
+00:02:14,950 --> 00:02:17,950
+Como a IA enxerga pedaços
+e não letras,
+
+58
+00:02:17,950 --> 00:02:19,650
+contar as letras
+de uma palavra
+
+59
+00:02:19,650 --> 00:02:20,950
+pode ser difícil para ela.
+
+60
+00:02:21,250 --> 00:02:23,500
+Na prática clínica,
+vale um cuidado.
+
+61
+00:02:23,500 --> 00:02:25,400
+A sigla IC pode ser
+
+62
+00:02:25,400 --> 00:02:27,150
+insuficiência cardíaca
+
+63
+00:02:27,150 --> 00:02:28,950
+ou intervalo de confiança.
+
+64
+00:02:28,950 --> 00:02:30,250
+O token é o mesmo,
+
+65
+00:02:30,250 --> 00:02:32,800
+e quem decide o sentido
+é o contexto.
+
+66
+00:02:32,800 --> 00:02:35,300
+Escreva de forma
+clara e completa.
+
+67
+00:02:35,400 --> 00:02:36,700
+No próximo episódio,
+
+68
+00:02:36,700 --> 00:02:39,250
+como a IA escolhe
+a próxima palavra?
+
+69
+00:02:39,320 --> 00:02:41,800
+Siga o perfil e salve
+para rever depois.
