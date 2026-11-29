@@ -8,7 +8,7 @@ const TL = JSON.parse(readFileSync(new URL("../data/timeline.json", import.meta.
 const TY = JSON.parse(readFileSync(new URL("../data/typing.json", import.meta.url), "utf8"));
 const SR = 48000;
 // duração: até o fim do último bloco produzido (os sons da abertura não mudam)
-const ENDS = [TL.durationSec, ...Object.values(TL.blocos || {}).map((b) => b.fim)];
+const ENDS = [TL.durationSec, TL.totalSec || 0, ...Object.values(TL.blocos || {}).map((b) => b.fim)];
 const N = Math.round(Math.max(...ENDS) * SR);
 
 let seed = 7741;
@@ -174,6 +174,18 @@ if (TL.blocos && TL.blocos.b1) {
 const fxL = new Float32Array(N), fxR = new Float32Array(N);
 for (let i = 0; i < N; i++) { const v = trans[i] + tokWet[i] + swell[i] + shimmer[i]; fxL[i] = v; fxR[i] = v; }
 writeWav("../public/sfx/transicao-fragmentos.wav", fxL, fxR);
+
+// amostras avulsas para eventos dos blocos 2–10: teclas (4 variações) e um toque seco de inserção
+for (let v = 0; v < 4; v++) {
+  const b = new Float32Array(Math.round(0.35 * SR)); addKey(b, 0.01, "char", -27 + v * 0.7);
+  const w = reverb(b, 0.22, 0.22, 3500); writeWavN(`../public/sfx/tecla_${v + 1}.wav`, w);
+}
+{
+  const b = new Float32Array(Math.round(0.4 * SR));
+  for (let n = 0; n < b.length; n++) { const tt = n / SR; b[n] = (Math.sin(2 * Math.PI * 1320 * tt) * Math.exp(-tt / 0.018) + 0.6 * Math.sin(2 * Math.PI * 660 * tt) * Math.exp(-tt / 0.03)) * db(-30) * Math.min(1, n / 40); }
+  writeWavN("../public/sfx/toque.wav", reverb(b, 0.3, 0.25, 5000));
+}
+function writeWavN(path, X) { writeWav(path, X, X); }
 
 // teclas: leve abertura estéreo (mono quase centrado, digitação à frente)
 writeWav("../public/sfx/teclas.wav", keysWet, keysWet);

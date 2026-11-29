@@ -79,10 +79,481 @@
     },
     {
       "in": 16.86,
-      "out": 19.2,
+      "out": 19.39,
       "lines": [
         "Quem faz essa tradução",
         "é o token."
+      ]
+    },
+    {
+      "in": 19.39,
+      "out": 21.8,
+      "lines": [
+        "Pense em como a gente",
+        "lê termos médicos."
+      ]
+    },
+    {
+      "in": 21.8,
+      "out": 23.18,
+      "lines": [
+        "Taquicardia:"
+      ]
+    },
+    {
+      "in": 23.18,
+      "out": 24.55,
+      "lines": [
+        "taqui, rápido;"
+      ],
+      "highlight": "rápido"
+    },
+    {
+      "in": 24.55,
+      "out": 26.25,
+      "lines": [
+        "cardia, coração."
+      ],
+      "highlight": "coração"
+    },
+    {
+      "in": 26.25,
+      "out": 29.25,
+      "lines": [
+        "A gente quebra a palavra",
+        "em pedaços conhecidos."
+      ]
+    },
+    {
+      "in": 29.25,
+      "out": 31.15,
+      "lines": [
+        "A IA faz algo parecido."
+      ]
+    },
+    {
+      "in": 31.15,
+      "out": 34.2,
+      "lines": [
+        "Antes de tudo, um programa",
+        "chamado tokenizador"
+      ],
+      "highlight": "tokenizador"
+    },
+    {
+      "in": 34.2,
+      "out": 36.95,
+      "lines": [
+        "corta o texto em pedaços",
+        "que aparecem muito."
+      ]
+    },
+    {
+      "in": 36.95,
+      "out": 39.0,
+      "lines": [
+        "Esses pedaços são os tokens."
+      ],
+      "highlight": "tokens"
+    },
+    {
+      "in": 39.41,
+      "out": 42.96,
+      "lines": [
+        "Veja a frase:"
+      ]
+    },
+    {
+      "in": 42.96,
+      "out": 45.78,
+      "lines": [
+        "Palavras comuns costumam",
+        "virar um token só."
+      ]
+    },
+    {
+      "in": 45.78,
+      "out": 49.35,
+      "lines": [
+        "Palavras longas ou raras",
+        "viram dois ou três pedaços."
+      ]
+    },
+    {
+      "in": 49.35,
+      "out": 52.78,
+      "lines": [
+        "A OpenAI e o Google dão",
+        "a mesma regra prática:"
+      ]
+    },
+    {
+      "in": 52.78,
+      "out": 54.6,
+      "lines": [
+        "em inglês, um token tem,"
+      ]
+    },
+    {
+      "in": 54.6,
+      "out": 56.55,
+      "lines": [
+        "em média, uns",
+        "quatro caracteres."
+      ]
+    },
+    {
+      "in": 56.84,
+      "out": 59.1,
+      "lines": [
+        "Outras línguas costumam",
+        "gastar mais."
+      ]
+    },
+    {
+      "in": 59.1,
+      "out": 62.7,
+      "lines": [
+        "Um estudo de Oxford mostrou",
+        "que o tokenizador do ChatGPT"
+      ]
+    },
+    {
+      "in": 62.7,
+      "out": 65.5,
+      "lines": [
+        "usava cerca de uma vez",
+        "e meia mais tokens"
+      ]
+    },
+    {
+      "in": 65.5,
+      "out": 68.3,
+      "lines": [
+        "para o mesmo texto em",
+        "italiano do que em inglês."
+      ]
+    },
+    {
+      "in": 68.3,
+      "out": 70.9,
+      "lines": [
+        "E cada empresa tem",
+        "o seu tokenizador."
+      ]
+    },
+    {
+      "in": 70.9,
+      "out": 73.3,
+      "lines": [
+        "O mesmo texto pode dar",
+        "contas diferentes"
+      ]
+    },
+    {
+      "in": 73.3,
+      "out": 75.7,
+      "lines": [
+        "no Claude, no ChatGPT",
+        "e no Gemini."
+      ]
+    },
+    {
+      "in": 76.09,
+      "out": 78.5,
+      "lines": [
+        "Depois, cada token",
+        "vira um número,"
+      ],
+      "highlight": "número"
+    },
+    {
+      "in": 78.5,
+      "out": 80.25,
+      "lines": [
+        "a sua posição",
+        "num dicionário."
+      ]
+    },
+    {
+      "in": 80.25,
+      "out": 82.1,
+      "lines": [
+        "E esse número vira",
+        "uma lista"
+      ]
+    },
+    {
+      "in": 82.1,
+      "out": 83.7,
+      "lines": [
+        "com milhares de",
+        "outros números,"
+      ]
+    },
+    {
+      "in": 83.7,
+      "out": 85.25,
+      "lines": [
+        "que carrega o significado."
+      ]
+    },
+    {
+      "in": 85.25,
+      "out": 88.5,
+      "lines": [
+        "Tokens de sentido parecido",
+        "ficam perto uns dos outros."
+      ]
+    },
+    {
+      "in": 88.86,
+      "out": 92.5,
+      "lines": [
+        "A partir daí, cada token",
+        "da frase recebe informação"
+      ]
+    },
+    {
+      "in": 92.5,
+      "out": 94.95,
+      "lines": [
+        "dos anteriores,",
+        "camada após camada,"
+      ]
+    },
+    {
+      "in": 94.95,
+      "out": 96.4,
+      "lines": [
+        "até o modelo estimar"
+      ]
+    },
+    {
+      "in": 96.4,
+      "out": 98.4,
+      "lines": [
+        "as probabilidades",
+        "do próximo token."
+      ],
+      "highlight": "probabilidades"
+    },
+    {
+      "in": 98.4,
+      "out": 101.8,
+      "lines": [
+        "Ele escolhe um, coloca",
+        "no fim do texto e repete,"
+      ]
+    },
+    {
+      "in": 101.8,
+      "out": 103.0,
+      "lines": [
+        "token por token."
+      ]
+    },
+    {
+      "in": 103.32,
+      "out": 104.95,
+      "lines": [
+        "Isso explica três coisas."
+      ]
+    },
+    {
+      "in": 104.95,
+      "out": 107.1,
+      "lines": [
+        "A primeira é a",
+        "memória de trabalho,"
+      ]
+    },
+    {
+      "in": 107.1,
+      "out": 109.15,
+      "lines": [
+        "chamada de",
+        "janela de contexto."
+      ],
+      "highlight": "janela de contexto"
+    },
+    {
+      "in": 109.15,
+      "out": 111.95,
+      "lines": [
+        "Quantos tokens o modelo",
+        "enxerga de uma vez?"
+      ]
+    },
+    {
+      "in": 111.95,
+      "out": 114.85,
+      "lines": [
+        "Hoje, Claude, ChatGPT",
+        "e Gemini têm modelos"
+      ]
+    },
+    {
+      "in": 114.85,
+      "out": 117.95,
+      "lines": [
+        "que chegam a cerca de",
+        "um milhão de tokens."
+      ]
+    },
+    {
+      "in": 117.95,
+      "out": 121.05,
+      "lines": [
+        "Pelas contas do Google,",
+        "isso dá uns oito romances."
+      ]
+    },
+    {
+      "in": 121.05,
+      "out": 123.3,
+      "lines": [
+        "O que passa do limite,",
+        "o modelo não vê."
+      ]
+    },
+    {
+      "in": 123.59,
+      "out": 125.3,
+      "lines": [
+        "A segunda é o custo."
+      ],
+      "highlight": "custo"
+    },
+    {
+      "in": 125.3,
+      "out": 127.85,
+      "lines": [
+        "Preço e energia são",
+        "contados por token,"
+      ]
+    },
+    {
+      "in": 127.85,
+      "out": 130.6,
+      "lines": [
+        "e os modelos que raciocinam",
+        "antes de responder"
+      ]
+    },
+    {
+      "in": 130.6,
+      "out": 132.6,
+      "lines": [
+        "gastam tokens que",
+        "você nem vê."
+      ]
+    },
+    {
+      "in": 132.68,
+      "out": 134.95,
+      "lines": [
+        "A terceira são alguns",
+        "erros estranhos."
+      ]
+    },
+    {
+      "in": 134.95,
+      "out": 137.95,
+      "lines": [
+        "Como a IA enxerga pedaços",
+        "e não letras,"
+      ]
+    },
+    {
+      "in": 137.95,
+      "out": 139.65,
+      "lines": [
+        "contar as letras",
+        "de uma palavra"
+      ]
+    },
+    {
+      "in": 139.65,
+      "out": 140.95,
+      "lines": [
+        "pode ser difícil para ela."
+      ]
+    },
+    {
+      "in": 141.25,
+      "out": 143.5,
+      "lines": [
+        "Na prática clínica,",
+        "vale um cuidado."
+      ]
+    },
+    {
+      "in": 143.5,
+      "out": 145.4,
+      "lines": [
+        "A sigla IC pode ser"
+      ]
+    },
+    {
+      "in": 145.4,
+      "out": 147.15,
+      "lines": [
+        "insuficiência cardíaca"
+      ]
+    },
+    {
+      "in": 147.15,
+      "out": 148.95,
+      "lines": [
+        "ou intervalo de confiança."
+      ]
+    },
+    {
+      "in": 148.95,
+      "out": 150.25,
+      "lines": [
+        "O token é o mesmo,"
+      ]
+    },
+    {
+      "in": 150.25,
+      "out": 152.8,
+      "lines": [
+        "e quem decide o sentido",
+        "é o contexto."
+      ],
+      "highlight": "contexto"
+    },
+    {
+      "in": 152.8,
+      "out": 155.3,
+      "lines": [
+        "Escreva de forma",
+        "clara e completa."
+      ]
+    },
+    {
+      "in": 155.4,
+      "out": 156.7,
+      "lines": [
+        "No próximo episódio,"
+      ]
+    },
+    {
+      "in": 156.7,
+      "out": 159.25,
+      "lines": [
+        "como a IA escolhe",
+        "a próxima palavra?"
+      ]
+    },
+    {
+      "in": 159.32,
+      "out": 161.8,
+      "lines": [
+        "Siga o perfil e salve",
+        "para rever depois."
       ]
     }
   ],
@@ -182,5 +653,6 @@
         ]
       ]
     }
-  }
+  },
+  "totalSec": 161.96
 }

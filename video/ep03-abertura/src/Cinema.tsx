@@ -45,9 +45,9 @@ const Sound: React.FC<{ from: number; fadeEnd: boolean }> = ({ from, fadeEnd }) 
   );
 };
 
-export type CinemaProps = { from?: number; fadeEnd?: boolean; seam?: number | null };
+export type CinemaProps = { from?: number; fadeEnd?: boolean; seam?: number | null; mute?: boolean };
 
-export const Cinema: React.FC<CinemaProps> = ({ from = 0, fadeEnd = true, seam = null }) => {
+export const Cinema: React.FC<CinemaProps> = ({ from = 0, fadeEnd = true, seam = null, mute = false }) => {
   const frame = useCurrentFrame() + from;
   const { fps } = useVideoConfig();
   const ready = useFontsReady();
@@ -55,7 +55,7 @@ export const Cinema: React.FC<CinemaProps> = ({ from = 0, fadeEnd = true, seam =
   const scrim = 1 - interpolate(t, [PUSH0, PUSH1], [0, 1], clamp);
   return (
     <AbsoluteFill style={{ background: "#000" }}>
-      <Sound from={from} fadeEnd={fadeEnd} />
+      {mute ? null : <Sound from={from} fadeEnd={fadeEnd} />}
       <Img src={staticFile(`frames/f${String(frame).padStart(4, "0")}.png`)} style={{ width: 1080, height: 1920 }} />
       {/* véu escuro só atrás da legenda enquanto a mesa está em quadro (legibilidade sobre o teclado) */}
       <AbsoluteFill

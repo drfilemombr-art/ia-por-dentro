@@ -8,6 +8,7 @@ const FACES: Array<[string, string, string]> = [
   ["Figtree", "fonts/figtree-latin-600-normal.woff2", "600"],
   ["Figtree", "fonts/figtree-latin-700-normal.woff2", "700"],
   ["Space Grotesk", "fonts/space-grotesk-latin-700-normal.woff2", "700"],
+  ["JetBrains Mono", "fonts/jetbrains-mono-latin-500-normal.woff2", "500"],
 ];
 
 let loaded: Promise<void> | null = null;

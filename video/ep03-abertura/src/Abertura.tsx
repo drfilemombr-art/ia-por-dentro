@@ -27,7 +27,7 @@ const FIELD_PAD_X = 88;               // margens do campo de texto (px de cena)
 const FIELD_PAD_TOP = 64;
 const FIELD_PAD_BOTTOM = 132;         // inclui a linha do botão de enviar
 const CAPTION_BOTTOM = 1430;          // base do bloco de legenda (acima da interface inferior do Reels)
-const CAPTION_W = 820;                // coluna central, longe dos botões da direita
+const CAPTION_W = 860;                // coluna central, longe dos botões da direita
 
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 const easeInOut = Easing.bezier(0.42, 0, 0.58, 1);
@@ -347,7 +347,7 @@ export const Captions: React.FC<{ t: number }> = ({ t }) => {
               textAlign: "center",
               fontFamily: FONT.caption,
               fontWeight: 700,
-              fontSize: 58,
+              fontSize: 54,
               lineHeight: 1.2,
               color: "#F5F7F9",
               textShadow: "0 2px 14px rgba(0,0,0,0.6)",
