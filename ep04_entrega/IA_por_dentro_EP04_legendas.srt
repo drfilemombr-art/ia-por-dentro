@@ -1,0 +1,151 @@
+1
+00:00:00,000 --> 00:00:02,159
+O ChatGPT já te passou uma referência
+
+2
+00:00:02,160 --> 00:00:03,420
+que não existe?
+
+3
+00:00:03,421 --> 00:00:05,699
+A neurologia tem um nome pra isso.
+
+4
+00:00:05,700 --> 00:00:07,339
+Na síndrome de Korsakoff,
+
+5
+00:00:07,340 --> 00:00:09,359
+o paciente preenche lacunas da memória
+
+6
+00:00:09,360 --> 00:00:11,139
+com relatos falsos.
+
+7
+00:00:11,140 --> 00:00:12,519
+Sem intenção de enganar.
+
+8
+00:00:12,520 --> 00:00:14,199
+Ele acredita no que diz.
+
+9
+00:00:14,200 --> 00:00:16,259
+Isso é confabulação.
+
+10
+00:00:16,260 --> 00:00:18,259
+A IA faz algo parecido.
+
+11
+00:00:18,260 --> 00:00:19,479
+Sem busca ativada,
+
+12
+00:00:19,480 --> 00:00:21,739
+ela não consulta um arquivo de fatos.
+
+13
+00:00:21,740 --> 00:00:23,619
+A cada token, calcula uma nota
+
+14
+00:00:23,620 --> 00:00:25,779
+para cada opção do dicionário,
+
+15
+00:00:25,780 --> 00:00:26,979
+transforma em probabilidades
+
+16
+00:00:26,980 --> 00:00:28,799
+e escolhe a mais provável.
+
+17
+00:00:28,800 --> 00:00:29,934
+Faltou o dado?
+
+18
+00:00:29,935 --> 00:00:32,039
+Ela completa com o plausível.
+
+19
+00:00:32,040 --> 00:00:33,679
+Um autor que parece real,
+
+20
+00:00:33,680 --> 00:00:35,219
+uma revista que existe,
+
+21
+00:00:35,220 --> 00:00:36,929
+um ano que faz sentido.
+
+22
+00:00:36,930 --> 00:00:38,019
+E tem mais:
+
+23
+00:00:38,020 --> 00:00:39,919
+segundo a própria OpenAI,
+
+24
+00:00:39,920 --> 00:00:41,719
+os testes que avaliam esses modelos
+
+25
+00:00:41,720 --> 00:00:43,499
+premiam o chute.
+
+26
+00:00:43,500 --> 00:00:46,259
+Errar vale o mesmo que dizer “não sei”.
+
+27
+00:00:46,260 --> 00:00:48,199
+Então eles são incentivados a chutar
+
+28
+00:00:48,200 --> 00:00:50,156
+em vez de admitir a dúvida.
+
+29
+00:00:50,157 --> 00:00:51,839
+Por isso, alguns autores preferem
+
+30
+00:00:51,840 --> 00:00:55,199
+chamar de confabulação, e não de alucinação:
+
+31
+00:00:55,200 --> 00:00:57,177
+não há percepção nenhuma.
+
+32
+00:00:57,178 --> 00:00:59,259
+Na prática: peça a fonte,
+
+33
+00:00:59,260 --> 00:01:01,039
+e abra a fonte.
+
+34
+00:01:01,040 --> 00:01:04,219
+Dose e conduta, só com referência oficial.
+
+35
+00:01:04,220 --> 00:01:06,739
+Tom confiante não é evidência.
+
+36
+00:01:06,740 --> 00:01:08,319
+No próximo episódio:
+
+37
+00:01:08,320 --> 00:01:11,659
+por que a mesma pergunta dá respostas diferentes?
+
+38
+00:01:11,660 --> 00:01:14,000
+Siga e salve.
